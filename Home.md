@@ -5,4 +5,5 @@ Here you will find all of the information relevant to contributors. We look forw
 Table of contents:  
 ------------------
 
-[Adding Functions to Besca](https://github.com/bedapub/besca/wiki/Adding-new-Functions#adding-new-functions-to-besca)
+[Adding Functions to Besca](https://github.com/bedapub/besca/wiki/Adding-new-Functions#adding-new-functions-to-besca)  
+[Generating updated Dokumentation](https://github.com/bedapub/besca/wiki/Generating-Documentation)  
