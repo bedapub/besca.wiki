@@ -17,7 +17,7 @@ An adherence to these guidelines will help ensure that we do not hinder each oth
 
 This automatically creates a directory called besca in the directory you `cd`'d into previously.
 
-##checking out a branch
+## checking out a branch
 
 On besca, we have three different branches including master and gh-pages. The gh-pages branch is only used for the documentation and should only be checked out when trying to build a more up-to-date version of the documentation. The process for checking out any of these branches is the same. Simple replace `branch_name` with the correct name of the branch.  
 `git checkout branch_name`
