@@ -5,5 +5,6 @@ Here you will find all of the information necessary to add your contributions to
 Table of contents:  
 ------------------
 
-[Adding Functions to Besca](https://github.com/bedapub/besca/wiki/Adding-new-Functions#adding-new-functions-to-besca)  
+[Using GitHub with Besca](https://github.com/bedapub/besca/wiki/Using-GitHub)
+[Adding Functions to Besca](https://github.com/bedapub/besca/wiki/Adding-new-Functions)  
 [Generating updated documentation](https://github.com/bedapub/besca/wiki/Generating-Documentation)  
