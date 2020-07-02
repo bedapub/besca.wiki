@@ -2,4 +2,4 @@ In Besca we strive to make single-cell sequencing analysis easily accessible to 
 
 ## Creating an Example 
 
-Please also refer to 
+Please also refer to [documenting functions](https://github.com/bedapub/besca/wiki/Adding-new-Functions#documenting-your-function)
