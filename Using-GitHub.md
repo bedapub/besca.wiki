@@ -12,14 +12,14 @@ An adherence to these guidelines will help ensure that we do not hinder each oth
 
 ## creating a local copy of the repository on your system
 1. navigate to the location on your hard drive where you want to keep the local copy of the repository
-2. Clone the git repository into your repository
+2. Clone the git repository into your repository. 
 `git clone https://github.com/bedapub/besca.git`
 
 This automatically creates a directory called besca in the directory you `cd`'d into previously.
 
 ##checking out a branch
 
-On besca, we have three different branches including master and gh-pages. The gh-pages branch is only used for the documentation and should only be checked out when trying to build a more up-to-date version of the documentation. The process for checking out any of these branches is the same. Simple replace `branch_name` with the correct name of the branch.
+On besca, we have three different branches including master and gh-pages. The gh-pages branch is only used for the documentation and should only be checked out when trying to build a more up-to-date version of the documentation. The process for checking out any of these branches is the same. Simple replace `branch_name` with the correct name of the branch.  
 `git checkout branch_name`
 
 Entering `git status` will always tell you which branch you have currently checked out!
@@ -28,18 +28,18 @@ Entering `git status` will always tell you which branch you have currently check
 
 After developing new code you may wish to push your changes back to the dev branch on GitHub to store them for later. This ensures that 1. you have a backup of your code and 2. you can revert back to the old versions in case something goes wrong during development. This procedure works the same for all branches but in general, you should only be developing on the dev branch!
 
-1. Check git status
-This lets you see which files have been changed and helps you ensure that the correct branch is checked out.
+1. Check git status  
+This lets you see which files have been changed and helps you ensure that the correct branch is checked out.  
 `git status`
 
-2. add the files you wish to commit
-`git add [file list]`
-(Alternatively, you can also use `git add --all` if you wish to commit all files that have changed.)
+2. add the files you wish to commit. 
+`git add [file list]`. 
+(Alternatively, you can also use `git add --all` if you wish to commit all files that have changed.)  
 
-3. commit your changes
-`git commit -m 'informative commit message'`
+3. commit your changes  
+`git commit -m 'informative commit message'`  
 
-4. Push your results
+4. Push your results  
 `git push branch_name`
 You will be asked to enter your username and password for GitHub.
 
