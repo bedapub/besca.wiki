@@ -1,5 +1,5 @@
-Welcome to the besca wiki!   
-Here you will find all of the information relevant to contributors. We look forward to seeing your contributions to besca.
+Welcome to BESCA's documentation for developers! 
+Here you will find all of the information necessary to add your contributions to BESCA. Welcome to the development team.  
 
 ------------------
 Table of contents:  
