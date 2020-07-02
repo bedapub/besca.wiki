@@ -14,6 +14,8 @@ finding the right place for your function within besca
 
 The besca package has been divided into three main submodules and additional supporting modules. The core subpackages contain useful functions for scRNA seq analysis, the import/export submodules contain functions to read and write data using our FAIR file formats, and the standard workflow subpackage only contains functions that have been specifically optimized for use in our standard processing pipeline.
 
+[[https://github.com/bedapub/besca/blob/master/docs/source/_images/besca_outline.jpg|ALT TEXT]]
+
 .. image:: _images/besca_outline.jpg
    :align: center
 
