@@ -22,6 +22,21 @@ This process should be performed every time that something is merged into the ma
 
 1. Activate besca environment  
 `source activate besca`
+
+A minimum number of sphinx related packages are required.
+Please make sure to run : 
+```
+conda install nbclean
+conda install sphinx
+conda install -c conda-forge sphinx-gallery
+conda install -c conda-forge sphinx-automodapi
+conda install -c conda-forge nbsphinx
+conda install -c conda-forge sphinx_rtd_theme
+conda install -c conda-forge pyyaml
+```
+
+if your enviromnent is incomplete for documentation generation
+
 2. Build new html sphinx documentation
 Navigate to folder /besca/docs and run:  
 `make html`
