@@ -9,3 +9,4 @@ Table of contents:
 [Adding Functions to Besca](https://github.com/bedapub/besca/wiki/Adding-new-Functions)  
 [Creating Tutorials and Examples](https://github.com/bedapub/besca/wiki/Creating-a-Tutorial-or-Example)  
 [Generating updated documentation](https://github.com/bedapub/besca/wiki/Generating-Documentation)   
+[Prepare a new release](https://github.com/bedapub/besca/wiki/Prepare-a-new-Release)   
