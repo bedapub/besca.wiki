@@ -137,4 +137,15 @@ best coding practices
 error messages
 ^^^^^^^^^^^^^^
 
-If you wish a function to exit because a condition is not fullfilled and throw an error message please use the :code:`sys.exit()` function. If you pass a :code:`0` to the function then the system will interpret the function as having ended successfully. If you pass anything else, e.g. :code:`sys.exit('error message')` it will interpret the function as having ended unsuccessfully. The text passed to the function will be returned as an error statement. Using this convention ensures that the system notifies the user of an occured error (if you simply use a print statement the user might overlook it) and stops the jupyter notebook from continueing running. In general it is good practice to include several checks in your function to ensure that the output is as it is intended to be.
+If you wish a function to exit because a condition is not fullfilled and throw an error message please use the :code:`sys.exit()` function. If you pass a :code:`0` to the function then the system will interpret the function as having ended successfully. If you pass anything else, e.g. :code:`sys.exit('error message')` it will interpret the function as having ended unsuccessfully. The text passed to the function will be returned as an error statement. Using this convention ensures that the system notifies the user of an occurred error (if you simply use a print statement the user might overlook it) and stops the jupyter notebook from continuing running. In general it is good practice to include several checks in your function to ensure that the output is as it is intended to be.
+
+
+
+^^^^^^^^^^^^^^
+Syntax
+^^^^^^^^^^^^^^
+
+Please try to keep to traditional formating of the new function; using `black` which should be available in your python IDE or could be called in command line using 
+`black file.py`
+once black available, for example in a conda enviroment 
+
