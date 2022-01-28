@@ -7,8 +7,11 @@ Please prepare in a separate branch the release, checking that
 * the documentation is running properly 
 * requirements are up to date 
 
--> Merge to the master branch
--> Flag the commit version on github
+
+Once you are happy with your release branch
+
+* Merge to the master branch
+* Flag the commit version on github
 
 Push the documentation for update.
 
