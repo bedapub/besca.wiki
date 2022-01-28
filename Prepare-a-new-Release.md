@@ -4,7 +4,8 @@
 Please prepare in a separate branch the release, checking that 
 
 * setup.py requires a change in version
-* the documentation is running properly 
+* the documentation is running and rendering  properly 
+     >  For this, please see [Generating-Documentation](https://github.com/bedapub/besca/wiki/Generating-Documentation)
 * requirements are up to date 
 
 
