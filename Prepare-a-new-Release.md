@@ -4,7 +4,7 @@
 Please prepare in a separate branch the release. Before a release: 
 
 * setup.py requires a change in version
-* before rendering the documentation; conf.py from `docs/sources/` requires a change of version too.
+* before rendering the documentation; `conf.py` from `docs/sources/` requires a change of version too.
 * the documentation should run and be rendering  properly 
      >  For this, please see [Generating-Documentation](https://github.com/bedapub/besca/wiki/Generating-Documentation)
 
