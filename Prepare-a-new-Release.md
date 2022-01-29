@@ -19,4 +19,8 @@ Once you are happy with your release branch
 
 Push the documentation for update.
 
+And inform your users ! Enjoy
+
+
+
 
